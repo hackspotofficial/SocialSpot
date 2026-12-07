@@ -34,21 +34,27 @@ Copy and paste the following commands one by one in your Terminal:
 # 1. Update and Upgrade System
 apt update && apt upgrade -y
 
+```bash
 # 2. Install Git
 pkg install git -y
 
+```bash
 # 3. Clone the Repository
 git clone https://github.com/HackSpotofficial/SocialSpot.git
 
+```bash
 # 4. Navigate into the Directory
 cd SocialSpot
 
+```bash
 # 5. Make the scripts executable
 chmod +x requirements.sh
 chmod +x socialspot.sh
 
+```bash
 # 6. Install Requirements (PHP, Python, Cloudflared)
 ./requirements.sh
 
+```bash
 # 7. Run the Main Tool
 ./socialspot.sh
