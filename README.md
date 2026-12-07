@@ -26,17 +26,42 @@ Welcome to **Social Spot**, a premium, locally hosted phishing simulation lab. T
 
 ---
 
-## 🚀 Quick Setup
+### 🚀 Quick Setup
 
 Copy and paste the following commands one by one in your Terminal:
 
+#### # 1. Update and Upgrade System
 ```bash
-# 1. Update and Upgrade System
 apt update && apt upgrade -y
+```
+
+#### # 2. Install Git
+```bash
 pkg install git -y
+```
+
+#### # 3. Clone the Repository
+```bash
 git clone https://github.com/HackSpotofficial/SocialSpot.git
+```
+
+#### # 4. Navigate into the Directory
+```bash
 cd SocialSpot
+```
+
+#### # 5. Make the scripts executable
+```bash
 chmod +x requirements.sh
 chmod +x socialspot.sh
+```
+
+#### # 6. Install Requirements
+```bash
 ./requirements.sh
+```
+
+#### # 7. Run the Main Tool
+```bash
 ./socialspot.sh
+```
