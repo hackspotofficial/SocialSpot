@@ -2,14 +2,15 @@
 
 Welcome to **Social Spot**, a premium, locally hosted phishing simulation lab. This tool is designed for cybersecurity students and ethical hackers to understand the mechanics of social engineering, credential harvesting, and secure UI development.
 
-> ⚠️ **LEGAL DISCLAIMER:** This tool is strictly for **EDUCATIONAL AND ETHICAL** purposes. Do not use this to target real individuals. All captured data is stored locally on your machine (`master_logs.txt`) and is never transmitted to any external server. The developer (HackSpot) is not responsible for any misuse.
+> ⚠️ **LEGAL DISCLAIMER:** This tool is strictly for **EDUCATIONAL AND ETHICAL** purposes. Do not use this to target real individuals. All captured data is stored locally on your machine (`master_logs.txt`) and is never transmitted to any external server. The developer (HackSpot) is not responsible for any misuse.,
 
 ---
 
 ### 📸 Screenshots
 
-![image](https://user-images.githubusercontent.com/...)
-![image](https://user-images.githubusercontent.com/...)
+![Terminal Interface](Terminal.jpg)
+
+![Admin Dashboard](Dashboard.jpg)
 *The real-time data capturing Admin Dashboard.*
 
 ---
