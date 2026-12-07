@@ -8,9 +8,8 @@ Welcome to **Social Spot**, a premium, locally hosted phishing simulation lab. T
 
 ### 📸 Screenshots
 
-![Terminal Interface](terminal.jpg)
-
-![Admin Dashboard](Image/dashboard.jpg)
+![image](https://user-images.githubusercontent.com/...)
+![image](https://user-images.githubusercontent.com/...)
 *The real-time data capturing Admin Dashboard.*
 
 ---
