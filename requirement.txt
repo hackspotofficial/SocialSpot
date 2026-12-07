@@ -1,0 +1,63 @@
+
+---
+
+### ⚙️ 2. `requirements.sh` (Auto-Installer)
+Yeh file Professor ke system me PHP aur Cloudflare install kar degi. 
+`nano requirements.sh` kholo aur yeh paste kar do:
+
+```bash
+#!/bin/bash
+
+echo "======================================================"
+echo "   Social Spot - Requirements Installer"
+echo "======================================================"
+
+# Check PHP
+if command -v php &> /dev/null; then
+    echo "[+] PHP is already installed."
+else
+    echo "[*] Installing PHP..."
+    pkg install php -y || sudo apt-get install php -y
+fi
+
+# Check Python (for URL encoding)
+if command -v python3 &> /dev/null; then
+    echo "[+] Python3 is already installed."
+else
+    echo "[*] Installing Python3..."
+    pkg install python -y || sudo apt-get install python3 -y
+fi
+
+# Check Cloudflared
+if command -v cloudflared &> /dev/null; then
+    echo "[+] Cloudflared is already installed."
+else
+    echo "[*] Installing Cloudflared (This may take a minute)..."
+    # Detect Architecture
+    ARCH=$(uname -m)
+    if [ "$ARCH" == "aarch64" ]; then
+        URL="https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64"
+    elif [ "$ARCH" == "arm" ]; then
+        URL="https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm"
+    else
+        URL="https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64"
+    fi
+    
+    wget $URL -O cloudflared
+    chmod +x cloudflared
+    
+    # Move to bin
+    if [ -d "$PREFIX/bin" ]; then
+        mv cloudflared $PREFIX/bin/
+    else
+        sudo mv cloudflared /usr/local/bin/
+    fi
+fi
+
+# Make main script executable
+chmod +x socialspot.sh
+
+echo "======================================================"
+echo "[+] All requirements installed successfully!"
+echo "[+] You can now run: ./socialspot.sh"
+echo "======================================================"
