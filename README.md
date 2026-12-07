@@ -1,4 +1,4 @@
-# 🎯 Social Spot - The purpose of making this tool is not something illegal, its purpose is to understand what phishing is and how it happens.
+# 🎯 Social Spot - Understand Phishing!
 
 Welcome to **Social Spot**, a premium, locally hosted phishing simulation lab. This tool is designed for cybersecurity students and ethical hackers to understand the mechanics of social engineering, credential harvesting, and secure UI development.
 
